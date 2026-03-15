@@ -1,0 +1,15 @@
+.DS_Store
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+vendor/
+dist/
+bin/
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
